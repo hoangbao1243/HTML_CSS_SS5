@@ -1,0 +1,151 @@
+Tôi hiểu rồi. Để bạn có thể chạy được ngay và ra kết quả chính xác cho từng yêu cầu, mình sẽ viết mã dưới dạng các file HTML riêng biệt, không gộp chung.
+
+1. Code cho phần Giới Thiệu và Liên Hệ
+Phần này áp dụng màu nền #f4f4f9 và màu tiêu đề #1e90ff.
+
+HTML
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body { margin: 0; padding: 20px; font-family: sans-serif; }
+        
+        .container {
+            background-color: #f4f4f9; 
+            padding: 40px;
+            text-align: center;
+        }
+
+        .title {
+            color: #1e90ff; 
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .content {
+            max-width: 800px;
+            margin: 0 auto 40px auto;
+            line-height: 1.6;
+        }
+
+        .contact-box {
+            display: inline-block;
+            text-align: left;
+        }
+
+        .contact-box p {
+            margin: 5px 0;
+        }
+
+        .label {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="title">Giới Thiệu</div>
+        <div class="content">
+            Phòng khám Nha khoa SmileCare chuyên cung cấp các dịch vụ chăm sóc răng miệng hiện đại, với đội ngũ bác sĩ chuyên nghiệp và thiết bị tiên tiến. Chúng tôi cam kết mang đến cho bạn một nụ cười khỏe đẹp.
+        </div>
+
+        <div class="title">Liên Hệ</div>
+        <div class="content">
+            Để đặt lịch hẹn hoặc nhận thêm thông tin, vui lòng liên hệ với chúng tôi:
+            <br><br>
+            <div class="contact-box">
+                <p><span class="label">Địa chỉ:</span> 123 Đường XYZ, Quận ABC, TP.HCM</p>
+                <p><span class="label">Điện thoại:</span> (028) 123 456 789</p>
+                <p><span class="label">Email:</span> lienhe@nhakhoasmilecare.com</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
+2. Code cho phần Form Biểu Mẫu
+Phần này áp dụng màu tiêu đề và viền input #1e90ff, màu nút #00bfff.
+
+HTML
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        
+        .form-container {
+            text-align: center;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .form-title {
+            color: #1e90ff; 
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .field-group {
+            margin-bottom: 15px;
+        }
+
+        .field-group label {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #1e90ff; 
+            box-sizing: border-box; 
+            outline: none;
+        }
+
+        /* Định dạng nút gửi */
+        .btn-submit {
+            background-color: #00bfff; 
+            color: white;
+            border: 1px solid #000;
+            padding: 8px 20px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <div class="form-title">Ý Kiến Phản Hồi tới Nha Sỹ</div>
+        
+        <form>
+            <div class="field-group">
+                <label>Họ và tên:</label>
+                <input type="text" placeholder="Nhập họ và tên">
+            </div>
+
+            <div class="field-group">
+                <label>Email:</label>
+                <input type="email" placeholder="Nhập email của bạn">
+            </div>
+
+            <div class="field-group">
+                <label>Phản hồi của bạn:</label>
+                <textarea rows="6" placeholder="Nhập ý kiến của bạn..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Gửi ý kiến</button>
+        </form>
+    </div>
+
+</body>
+</html> 
